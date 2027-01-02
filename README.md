@@ -77,7 +77,6 @@
 | [Tsdl](https://erratique.ch/software/tsdl) | OCaml bindings for SDL2 providing thin, type-safe functional abstractions | [```ISC```][ISC] |
 | [SDLAda](https://github.com/Lucretia/sdlada) | Ada 2012 bindings for SDL2 | [```ZLIB```][ZLIB] |
 | [sdl.cr](https://github.com/ysbaddaden/sdl.cr) | Crystal language wrapper for SDL2 | [```APACHE2```][APACHE2] |
-| [SDL_ts](https://github.com/smack0007/SDL_ts) | TypeScript bindings for SDL2, running on Deno | [```MIT```][MIT] |
 | [vlang/sdl](https://github.com/vlang/sdl) | Native bindings for the V programming language | [```MIT```][MIT] |
 | [BeefLibs SDL2](https://github.com/beefytech/Beef/tree/master/BeefLibs/SDL2) | Native bindings for the performance-focused Beef programming language | [```BSD-3```][BSD-3] |
 | [sdlpp](https://github.com/mika314/sdlpp) | C++ wrapper for SDL | [```MIT```][MIT] |
@@ -150,7 +149,6 @@
 | Name | Description | License |
 | ---- | ----------- | ------- |
 | [SDL-gpu](https://github.com/grimfang4/sdl-gpu) | High-level C library designed for fast 2D GPU batch rendering on top of SDL | [```MIT```][MIT] |
-| [SDL2_shader](https://github.com/powertomato/SDL2_shader) | Unofficial SDL2 extension library allowing custom HLSL/GLSL shaders on SDL renderers | [```ZLIB```][ZLIB] |
 | [HybridRenderingEngine](https://github.com/Angelo1211/HybridRenderingEngine) | Clustered forward/deferred 3D renderer written in C++ and OpenGL with SDL2 | [```MIT```][MIT] |
 | [bgfx](https://github.com/bkaradzic/bgfx) | Cross-platform, graphics API-agnostic rendering engine that pairs with SDL windowing | [```BSD-2```][BSD-2] |
 | [Milton](https://github.com/serge-rgb/milton) | Open-source endless-canvas painting application utilizing C++ and SDL | [```GPL```][GPL] |
