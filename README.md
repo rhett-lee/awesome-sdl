@@ -181,7 +181,7 @@
 | Name | Description | License |
 | ---- | ----------- | ------- |
 | [Circle-libsdl2](https://github.com/nickelc/circle-libsdl2) | Bare-metal SDL2 shim enabling SDL apps to run on Raspberry Pi with no operating system | [```GPL```][GPL] |
-| [libx11-compat](https://github.com/nickelc/libx11-compat) | X11 compatibility shim built on top of SDL for lightweight environments | [```MIT```][MIT] |
+| [libx11-compat](https://github.com/sysprog21/libx11-compat) | X11 compatibility shim built on top of SDL for lightweight environments | [```MIT```][MIT] |
 | [Cytopia](https://github.com/CytopiaTeam/Cytopia) | Open-source retro city building game engine built on SDL2 | [```GPL2```][GPL2] |
 | [GGPO](https://github.com/pond3r/ggpo) | Peer-to-peer rollback networking SDK frequently paired with SDL for frame-accurate input polling | [```MIT```][MIT] |
 | [Box2D](https://github.com/erincatto/box2d) | 2D physics engine commonly paired with SDL rendering pipelines | [```MIT```][MIT] |
