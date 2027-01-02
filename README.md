@@ -49,12 +49,10 @@
 | [MicroUI](https://github.com/rxi/microui) | Extremely tiny (~1,100 lines of C) portable immediate-mode UI framework | [```MIT```][MIT] |
 | [LVGL](https://github.com/lvgl/lv_port_pc_eclipse) | Embedded system GUI engine with an official desktop SDL simulator driver | [```MIT```][MIT] |
 | [kiss_sdl](https://github.com/actsl/kiss_sdl) | Simple, lightweight C widget toolkit (buttons, textboxes, scrollbars) built for SDL2 | [```ZLIB```][ZLIB] |
-| [Agar](https://github.com/JulNadeworski/libagar) | Portable GUI toolkit for C/C++ cross-platform apps using SDL as a rendering target | [```BSD-2```][BSD-2] |
+| [Agar](https://github.com/JulNadeauCA/libagar) | Portable GUI toolkit for C/C++ cross-platform apps using SDL as a rendering target | [```BSD-2```][BSD-2] |
 | [GUIslice](https://github.com/ImpulseAdventure/GUIslice) | Lightweight embedded GUI in C for touchscreens, using SDL as its desktop simulation target | [```MIT```][MIT] |
-| [SDL_gui](https://github.com/aspect-software/SDL_gui) | C++ GUI library supporting internationalized fonts (via HarfBuzz) and icons built on SDL2 | [```MIT```][MIT] |
+| [SDL_gui](https://github.com/mozeal/SDL_gui) | C++ GUI library supporting internationalized fonts (via HarfBuzz) and icons built on SDL2 | [```MIT```][MIT] |
 | [Zep](https://github.com/Rezonality/zep) | Embeddable text editor component with Vim keybindings and native SDL support | [```MIT```][MIT] |
-| [cimgui-sdl2](https://github.com/nickyc975/cimgui-sdl2) | Auto-generated C bindings for Dear ImGui using the SDL2 backend | [```MIT```][MIT] |
-| [Nuklear_SDL](https://github.com/nickvdw/Nuklear_SDL) | Single-header adapter connecting Nuklear UI directly to the SDL2 rendering pipeline | [```MIT```][MIT] |
 
 ## Language Bindings & Wrappers
 
@@ -70,7 +68,7 @@
 | [SDL2-CS](https://github.com/flibitijibibo/SDL2-CS) | C# / .NET C-style bindings for SDL2 | [```ZLIB```][ZLIB] |
 | [SDL3-CS](https://github.com/ppy/SDL3-CS) | C# / .NET C-style bindings for SDL3 | [```ZLIB```][ZLIB] |
 | [Zig-SDL](https://github.com/ikskuh/SDL.zig) | Idiomatic bindings for the Zig programming language | [```MIT```][MIT] |
-| [sdl2-nim](https://github.com/nickel-lang/sdl2-nim) | Official Nim language wrappers for SDL2 | [```MIT```][MIT] |
+| [sdl2-nim](https://github.com/nim-lang/sdl2) | Official Nim language wrappers for SDL2 | [```MIT```][MIT] |
 | [BindBC-SDL](https://github.com/BindBC/bindbc-sdl) | D programming language dynamic bindings for SDL2 and extensions | [```BSL-1.0```][BOOST] |
 | [Haskell-sdl2](https://hackage.haskell.org/package/sdl2) | High-level, type-safe Haskell bindings for SDL2 | [```BSD-3```][BSD-3] |
 | [Lua-SDL2](https://github.com/Tangent128/luasdl2) | Pure C Lua bindings exposing SDL2 functionality directly to Lua scripts | [```ISC```][ISC] |
@@ -79,7 +77,6 @@
 | [Tsdl](https://erratique.ch/software/tsdl) | OCaml bindings for SDL2 providing thin, type-safe functional abstractions | [```ISC```][ISC] |
 | [SDLAda](https://github.com/Lucretia/sdlada) | Ada 2012 bindings for SDL2 | [```ZLIB```][ZLIB] |
 | [sdl.cr](https://github.com/ysbaddaden/sdl.cr) | Crystal language wrapper for SDL2 | [```APACHE2```][APACHE2] |
-| [SDL_ts](https://github.com/nicholasjpaterno/SDL_ts) | TypeScript / JavaScript wrapper for Node.js using SDL2 native modules | [```MIT```][MIT] |
 | [vlang/sdl](https://github.com/vlang/sdl) | Native bindings for the V programming language | [```MIT```][MIT] |
 | [BeefLibs SDL2](https://github.com/beefytech/Beef/tree/master/BeefLibs/SDL2) | Native bindings for the performance-focused Beef programming language | [```BSD-3```][BSD-3] |
 | [sdlpp](https://github.com/mika314/sdlpp) | C++ wrapper for SDL | [```MIT```][MIT] |
@@ -103,8 +100,7 @@
 | [Raylib](https://github.com/raysan5/raylib) | C library that allows compiling with an SDL backend for display and input | [```ZLIB```][ZLIB] |
 | [Godot Engine](https://github.com/godotengine/godot) | Uses SDL abstractions on specific display platforms and backends | [```MIT```][MIT] |
 | [OpenXcom](https://github.com/OpenXcom/OpenXcom) | Open-source game engine reimplementation of UFO: Enemy Unknown using SDL | [```GPL```][GPL] |
-| [Lumina Engine](https://github.com/nickelc/lumina) | Multiplatform 2D RPG engine designed for PC and homebrew consoles via SDL2 | [```MIT```][MIT] |
-| [Nozomi Engine](https://github.com/nicholaspsmith/nozomi) | Lightweight 2D/3D C++ game rendering engine built on SDL2 | [```MIT```][MIT] |
+| [Lumina Engine](https://github.com/tifasoftware/LuminaEngine) | Multiplatform 2D RPG engine designed for PC and homebrew consoles via SDL2 | [```LGPL```][LGPL] |
 | [Oxygine](https://github.com/oxygine/oxygine-framework) | C++ 2D game engine/framework designed for mobile and desktop development | [```MIT```][MIT] |
 
 ## Classic Game Source Ports & Re-Implementations
@@ -118,7 +114,7 @@
 | [OpenLoco](https://github.com/OpenLoco/OpenLoco) | Open-source re-implementation of Chris Sawyer's Locomotion using SDL2 | [```MIT```][MIT] |
 | [VCMI](https://github.com/vcmi/vcmi) | Open-source engine rewrite for Heroes of Might and Magic III built on SDL2 | [```GPL2```][GPL2] |
 | [OpenXRay](https://github.com/OpenXRay/xray-16) | Community-driven 64-bit engine upgrade for the S.T.A.L.K.E.R. game series | [```BSD-3```][BSD-3] |
-| [Shockolate](https://github.com/nickelc/shockolate) | Cross-platform System Shock source port powered by SDL and OpenGL | [```GPL```][GPL] |
+| [Shockolate](https://github.com/Interrupt/systemshock) | Cross-platform System Shock source port powered by SDL and OpenGL | [```GPL```][GPL] |
 | [Fallout 2 CE](https://github.com/alexbatalov/fallout2-ce) | Open-source C++ and SDL engine rewrite for Fallout 2 | [```UNLICENSE```][UNLICENSE] |
 | [Teeworlds](https://github.com/teeworlds/teeworlds) | Online multi-player 2D retro shooting game engine powered by SDL | [```ZLIB```][ZLIB] |
 
@@ -153,10 +149,9 @@
 | Name | Description | License |
 | ---- | ----------- | ------- |
 | [SDL-gpu](https://github.com/grimfang4/sdl-gpu) | High-level C library designed for fast 2D GPU batch rendering on top of SDL | [```MIT```][MIT] |
-| [SDL2_shader](https://github.com/nickelc/sdl2-shader) | Unofficial SDL2 extension library allowing custom HLSL/GLSL shaders on SDL renderers | [```MIT```][MIT] |
-| [HybridRenderingEngine](https://github.com/nickelc/HybridRenderingEngine) | Clustered forward/deferred 3D renderer written in C++ and OpenGL with SDL2 | [```MIT```][MIT] |
+| [HybridRenderingEngine](https://github.com/Angelo1211/HybridRenderingEngine) | Clustered forward/deferred 3D renderer written in C++ and OpenGL with SDL2 | [```MIT```][MIT] |
 | [bgfx](https://github.com/bkaradzic/bgfx) | Cross-platform, graphics API-agnostic rendering engine that pairs with SDL windowing | [```BSD-2```][BSD-2] |
-| [Milton](https://github.com/nicholaspsmith/milton) | Open-source endless-canvas painting application utilizing C++ and SDL | [```MIT```][MIT] |
+| [Milton](https://github.com/serge-rgb/milton) | Open-source endless-canvas painting application utilizing C++ and SDL | [```GPL```][GPL] |
 | [sdl-stb-font](https://github.com/SnapperTT/sdl-stb-font) | Renders text using STB_Truetype in pure SDL | [```PD```][PD] |
 | [SDL_stbimage.h](https://github.com/DanielGibson/Snippets/blob/master/SDL_stbimage.h) | Load images into SDL with [stb_image.h](https://github.com/nothings/stb) | [```PD```][PD] |
 | [gl3w](https://github.com/skaslev/gl3w) | OpenGL extension loader routinely bundled into SDL boilerplate setups | [```UNLICENSE```][UNLICENSE] |
@@ -171,16 +166,16 @@
 | [Moonlight-QT](https://github.com/moonlight-stream/moonlight-qt) | Open-source GameStream client for NVIDIA hardware using SDL2 for input and display | [```GPL```][GPL] |
 | [MLT Multimedia Framework](https://github.com/mltframework/mlt) | Open-source video editing framework utilizing SDL for audio/video playback | [```LGPL```][LGPL] |
 | [FreeRDP](https://github.com/FreeRDP/FreeRDP) | Remote Desktop Protocol (RDP) client implementation featuring an SDL frontend | [```APACHE2```][APACHE2] |
-| [Lagrange](https://github.com/nicholaspsmith/lagrange) | GUI client for the Gemini protocol written in C and built with SDL2 | [```BSD-2```][BSD-2] |
+| [Lagrange](https://github.com/skyjake/lagrange) | GUI client for the Gemini protocol written in C and built with SDL2 | [```BSD-2```][BSD-2] |
 | [video-compare](https://github.com/pixop/video-compare) | Split-screen video comparison utility utilizing SDL2 and C++ | [```GPL2```][GPL2] |
-| [vp (Viewer Picture)](https://github.com/nicholaspsmith/vp) | Lightweight image viewer/slideshow app written in C using SDL2 | [```MIT```][MIT] |
+| [vp (Viewer Picture)](https://github.com/erikg/vp) | Lightweight image viewer/slideshow app written in C using SDL2 | [```GPL```][GPL] |
 | [SDL_kitchensink](https://github.com/katajakasa/SDL_kitchensink) | FFmpeg and SDL3 based library for audio and video playback, written in C99 | [```MIT```][MIT] |
 
 ## System Shims, Portability, & Helper Libraries
 
 | Name | Description | License |
 | ---- | ----------- | ------- |
-| [Circle-libsdl2](https://github.com/nickelc/circle-libsdl2) | Bare-metal SDL2 shim enabling SDL apps to run on Raspberry Pi with no operating system | [```GPL```][GPL] |
+| [Circle-libsdl2](https://github.com/Xalior/circle-libsdl2) | Bare-metal SDL2 shim enabling SDL apps to run on Raspberry Pi with no operating system | [```ZLIB```][ZLIB] |
 | [libx11-compat](https://github.com/sysprog21/libx11-compat) | X11 compatibility shim built on top of SDL for lightweight environments | [```MIT```][MIT] |
 | [Cytopia](https://github.com/CytopiaTeam/Cytopia) | Open-source retro city building game engine built on SDL2 | [```GPL2```][GPL2] |
 | [GGPO](https://github.com/pond3r/ggpo) | Peer-to-peer rollback networking SDK frequently paired with SDL for frame-accurate input polling | [```MIT```][MIT] |
@@ -188,7 +183,6 @@
 | [Chipmunk2D](https://github.com/slembcke/Chipmunk2D) | Fast 2D rigid body physics library with community-maintained SDL render wrappers | [```MIT```][MIT] |
 | [SDL_GameControllerDB](https://github.com/gabomdq/SDL_GameControllerDB) | Community-maintained database of controller mappings for SDL's GameController API | [```PD```][PD] |
 | [SDL_FontCache](https://github.com/grimfang4/SDL_FontCache) | Font caching library for SDL2_ttf designed to speed up text rendering performance | [```MIT```][MIT] |
-| [SDL_SpriteMap](https://github.com/nickelc/sdl-spritemap) | Lightweight sprite sheet loader and renderer helper library for SDL2 | [```MIT```][MIT] |
 
 ## Templates
 
