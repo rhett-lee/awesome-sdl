@@ -65,6 +65,7 @@
 | [sdl2-rs](https://github.com/Rust-SDL2/rust-sdl2) | Safe, idiomatic Rust bindings for SDL2 | [```MIT```][MIT] |
 | [sdl3-rs](https://github.com/revmischa/sdl3-rs) | Safe, idiomatic Rust bindings for SDL3 | [```MIT```][MIT] |
 | [go-sdl2](https://github.com/veandco/go-sdl2) | Go language wrappers for SDL2 and its extension libraries | [```BSD-3```][BSD-3] |
+| [go-sdl3](https://github.com/Zyko0/go-sdl3) | Go bindings for SDL3 | [```MIT```][MIT] |
 | [SDL2-CS](https://github.com/flibitijibibo/SDL2-CS) | C# / .NET C-style bindings for SDL2 | [```ZLIB```][ZLIB] |
 | [SDL3-CS](https://github.com/ppy/SDL3-CS) | C# / .NET C-style bindings for SDL3 | [```ZLIB```][ZLIB] |
 | [Zig-SDL](https://github.com/ikskuh/SDL.zig) | Idiomatic bindings for the Zig programming language | [```MIT```][MIT] |
